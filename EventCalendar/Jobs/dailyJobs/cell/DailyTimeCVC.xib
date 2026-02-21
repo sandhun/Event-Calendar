@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="17700" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17703"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="OpenSans-Regular.ttf">
+            <string>OpenSans</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <collectionViewCell opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" userInteractionEnabled="NO" contentMode="center" reuseIdentifier="DailyTimeCell" id="gTV-IL-0wX" customClass="DailyTimeCVC" customModule="MotorOne" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="74" height="50"/>
+            <autoresizingMask key="autoresizingMask"/>
+            <view key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center">
+                <rect key="frame" x="0.0" y="0.0" width="74" height="50"/>
+                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="jVX-YF-YSw">
+                        <rect key="frame" x="0.0" y="0.0" width="66.5" height="50"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="0.00" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="8g0-yF-hm7">
+                        <rect key="frame" x="15" y="0.0" width="54" height="20"/>
+                        <fontDescription key="fontDescription" name="OpenSans" family="Open Sans" pointSize="14"/>
+                        <color key="textColor" red="0.69019607843137254" green="0.74509803921568629" blue="0.83137254901960778" alpha="1" colorSpace="calibratedRGB"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="YMO-Ue-PV8">
+                        <rect key="frame" x="59" y="0.0" width="15" height="50"/>
+                        <constraints>
+                            <constraint firstAttribute="width" constant="15" id="bwF-Iw-cYg"/>
+                        </constraints>
+                    </view>
+                    <view clipsSubviews="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="TVm-2V-nMa">
+                        <rect key="frame" x="59" y="0.0" width="15" height="15"/>
+                        <color key="backgroundColor" red="0.015686274510000001" green="0.71764705880000002" blue="0.7843137255" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="15" id="DSQ-Ig-7ee"/>
+                            <constraint firstAttribute="width" constant="15" id="pSa-oR-ghk"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="7.5"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+            </view>
+            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+            <constraints>
+                <constraint firstItem="YMO-Ue-PV8" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="8Ta-SP-atd"/>
+                <constraint firstItem="TVm-2V-nMa" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="E8i-GT-uj3"/>
+                <constraint firstAttribute="trailing" secondItem="jVX-YF-YSw" secondAttribute="trailing" constant="7.5" id="GTV-Dv-i04"/>
+                <constraint firstItem="jVX-YF-YSw" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="H7R-bE-Rz3"/>
+                <constraint firstAttribute="trailing" secondItem="8g0-yF-hm7" secondAttribute="trailing" constant="5" id="RGY-fZ-awS"/>
+                <constraint firstAttribute="trailing" secondItem="TVm-2V-nMa" secondAttribute="trailing" id="YQH-Kb-Agg"/>
+                <constraint firstAttribute="bottom" secondItem="jVX-YF-YSw" secondAttribute="bottom" id="ixE-Kb-QlT"/>
+                <constraint firstItem="8g0-yF-hm7" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" constant="15" id="mI7-BA-4pK"/>
+                <constraint firstItem="8g0-yF-hm7" firstAttribute="top" secondItem="gTV-IL-0wX" secondAttribute="top" id="mcv-37-4WZ"/>
+                <constraint firstAttribute="bottom" secondItem="YMO-Ue-PV8" secondAttribute="bottom" id="oJs-oG-Z8c"/>
+                <constraint firstAttribute="trailing" secondItem="YMO-Ue-PV8" secondAttribute="trailing" id="paU-LX-GGs"/>
+                <constraint firstItem="jVX-YF-YSw" firstAttribute="leading" secondItem="gTV-IL-0wX" secondAttribute="leading" id="tdB-9c-pWD"/>
+            </constraints>
+            <connections>
+                <outlet property="currentTimeDot" destination="TVm-2V-nMa" id="wnc-e3-usH"/>
+                <outlet property="dashedView" destination="YMO-Ue-PV8" id="HHV-nc-0Ln"/>
+                <outlet property="lblTime" destination="8g0-yF-hm7" id="Bpk-49-u5L"/>
+            </connections>
+            <point key="canvasLocation" x="95.652173913043484" y="67.633928571428569"/>
+        </collectionViewCell>
+    </objects>
+</document>
